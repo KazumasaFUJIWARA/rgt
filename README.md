@@ -71,6 +71,12 @@
 - **Typst版**: [`typst/document_typst.typ`](typst/document_typst.typ) - Typstでの使用例
 	- 対応PDF: [`typst/document_typst.typ`](typst/document_typst.pdf)
 
+### エージェント向けの句読点ルール
+
+- このフォーマットで論文を執筆・編集するときは、読点に半角カンマ `,`、句点に半角ピリオド `.` を使う。
+- 文中の数式と独立行の数式にも、文の区切りや文末に当たる箇所では、同じ句読点を付ける。
+- アプリ開発時の画面表示などの文言には、`、` と `。` も使ってよい。
+
 ## インストール
 
 ### TeX版
